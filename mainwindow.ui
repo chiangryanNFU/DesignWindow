@@ -46,8 +46,16 @@
     <addaction name="actionCopy"/>
     <addaction name="actionAll"/>
    </widget>
+   <widget class="QMenu" name="menu_Theme">
+    <property name="title">
+     <string>主題(&amp;T)</string>
+    </property>
+    <addaction name="actionDarkTheme"/>
+    <addaction name="actionLightTheme"/>
+   </widget>
    <addaction name="menu_F"/>
    <addaction name="menu_E"/>
+   <addaction name="menu_Theme"/>
   </widget>
   <widget class="QToolBar" name="filetoolBar">
    <property name="windowTitle">
@@ -159,6 +167,16 @@
    </property>
    <property name="menuRole">
     <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionDarkTheme">
+   <property name="text">
+    <string>深色主題(&amp;D)</string>
+   </property>
+  </action>
+  <action name="actionLightTheme">
+   <property name="text">
+    <string>淺色主題(&amp;L)</string>
    </property>
   </action>
  </widget>
