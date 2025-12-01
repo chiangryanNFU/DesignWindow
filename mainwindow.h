@@ -12,5 +12,9 @@ class MainWindow : public QMainWindow,
 public:
     MainWindow(QWidget *parent = nullptr);
     ~MainWindow();
+
+private slots:
+    void setDarkTheme();
+    void setLightTheme();
 };
 #endif // MAINWINDOW_H
