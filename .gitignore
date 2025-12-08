@@ -18,6 +18,7 @@
 .#*
 *.*#
 core
+moc_*.h
 !core/
 tags
 .DS_Store
@@ -72,6 +73,7 @@ CMakeLists.txt.user*
 # --------
 *.dll
 *.exe
+DesignWindow
 
 # Directories with generated files
 .moc/
